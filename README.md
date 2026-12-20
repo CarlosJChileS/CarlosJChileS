@@ -6,23 +6,62 @@
 
 I build web applications and REST APIs with **C#, ASP.NET Core, React and TypeScript**. At ULEAM, I developed university systems with Blazor Server. For a law firm, I built a CRM that connected cases, meetings and finances.
 
-## Full-stack applications
+## Featured projects
 
-| Project | What I built | Explore |
-| --- | --- | --- |
-| **AlertaViva** | A flood response map for Ecuador. I added volunteer registration and ranked nearby aid using shared location data. **React, TypeScript, Leaflet, Supabase** | [Map](https://alertaviva.vercel.app/mapa) · [Code](https://github.com/CarlosJChileS/AlertaViva) |
-| **LearnPro Academy** | A course platform with Stripe subscriptions, an admin panel and 30 Supabase Edge Functions. **React, TypeScript, Supabase, Stripe** | [Code](https://github.com/CarlosJChileS/learnpro-academy) |
-| **TaskMate** | A task manager with a REST API. I packaged the services with Docker Compose and improved error logging. GitHub Actions deploys the app to Azure. **Node.js, Express, PostgreSQL** | [Code](https://github.com/CarlosJChileS/taskmate) |
+### 1. 🏆 RastroSeguro · Viamatica HackIAthon 2026 finalist
 
-## Applied AI and data · Team projects
+Our team built an assistant that helps insurance analysts prioritize suspicious claims for human review. I implemented persistent chat history and PDF case reports so analysts could resume investigations and share their findings.
 
-| Project | My contribution | Explore |
-| --- | --- | --- |
-| **RastroSeguro** | **Viamatica HackIAthon 2026 finalist.** I added persistent chat history and PDF reports so insurance analysts could resume and share fraud investigations. **React, TypeScript, FastAPI** | [Project](https://github.com/Marcwos/RastroSeguro_hackIAthon) · [Commits](https://github.com/Marcwos/RastroSeguro_hackIAthon/commits?author=CarlosJChileS) |
-| **ExposIA** | I integrated slide analysis and pronunciation feedback into a presentation coach and added thumbnail previews to the slide library. **React, NestJS, TypeScript** | [Demo](https://exposia-clean.vercel.app) · [Commits](https://github.com/DweskZ/ExposiaClean/commits?author=CarlosJChileS) |
-| **Brecha Tecnológica Ecuador** | For our thesis, I made trend charts and correlation views load independently of the API. The dashboard uses INEC and World Bank data to explore technology access in Ecuador. **Python, FastAPI, React** | [Dashboard](https://brechatecnologicaenelecuador.vercel.app) |
+**React · TypeScript · Python · FastAPI** · [Repository](https://github.com/Marcwos/RastroSeguro_hackIAthon) · [My commits](https://github.com/Marcwos/RastroSeguro_hackIAthon/commits?author=CarlosJChileS)
 
-[More team contributions](https://carlos-chile-portfolio.vercel.app/#team) · [Portafolio en español](https://carlos-chile-portfolio.vercel.app/?lang=es)
+### 2. Brecha Tecnológica en el Ecuador · Thesis research
+
+How does access to technology vary across Ecuador? Our dashboard combines INEC and World Bank data. I adapted the trend charts and correlation explorer to load from static datasets independently of the API.
+
+**Python · FastAPI · React** · [Explore the dashboard](https://brechatecnologicaenelecuador.vercel.app)
+
+### 3. ExposIA Clean · AI presentation coach
+
+I integrated visual slide analysis and pronunciation feedback so students could review both their slides and their delivery. I also added thumbnail previews and filters to the presentation library.
+
+**React · TypeScript · NestJS** · [Live demo](https://exposia-clean.vercel.app) · [My commits](https://github.com/DweskZ/ExposiaClean/commits?author=CarlosJChileS)
+
+### 4. AlertaViva · Community flood response
+
+I built a map for exploring flood reports in Ecuador, added volunteer registration and used shared location data to show nearby aid first.
+
+**React · TypeScript · Leaflet · Supabase** · [Open map](https://alertaviva.vercel.app/mapa) · [Repository](https://github.com/CarlosJChileS/AlertaViva)
+
+### 5. ILIA · AI education and certification
+
+ILIA assesses how learners write prompts and evaluate results. I added grading, notifications and resubmissions to the coding lab so students could act on instructor feedback.
+
+**Python · RustFS** · [Repository](https://github.com/lesquel/ilia) · [My commits](https://github.com/lesquel/ilia/commits?author=CarlosJChileS)
+
+### 6. MCP Leyes Ecuador para Desarrolladores · Developer tools
+
+I built a local Model Context Protocol server that connects AI assistants to Ecuadorian technology and data governance rules. It helps developers map documented obligations to technical controls and track remediation tasks.
+
+**TypeScript · MCP · stdio** · [Repository and setup](https://github.com/CarlosJChileS/eculegaldev)
+
+## More team projects
+
+| Project | My contribution |
+| --- | --- |
+| [Yapa](https://github.com/justinz12xd/HACKATON-TAWS/commits?author=CarlosJChileS) | Connected voice recording to transcription and a financial assistant. Tested microphone permissions with Playwright. |
+| [WatchHub](https://github.com/4NDR3S-01/ModeladoWatchub/commits?author=CarlosJChileS) | Refactored the OMDb integration, added playback progress and worked on Stripe payments. |
+| [MedicIAna](https://github.com/justinz12xd/MedicIAna/commits?author=CarlosJChileS) | Added triage severity levels and tracked model token usage across chat and recommendations. |
+| [Aristóteles](https://github.com/justinz12xd/Arist-teles/commits?author=CarlosJChileS) | Implemented local chat storage and integrated Supabase for sessions and messages. |
+| [SIAP](https://github.com/marco-zambrano/SIAP--autocomplete-script/commits?author=CarlosJChileS) | Added persistent settings and support for forms embedded across multiple frames. |
+| [Dashboard Ambiental](https://github.com/DweskZ/Dashboard_Ambiental/commits?author=CarlosJChileS) | Split the Vue frontend into modules and built the sign-in and registration screens. |
+
+## Other projects
+
+- [LearnPro Academy](https://github.com/CarlosJChileS/learnpro-academy) · Course delivery, Stripe subscriptions and an admin panel backed by 30 Supabase Edge Functions.
+- [TaskMate](https://github.com/CarlosJChileS/taskmate) · Node.js REST API, PostgreSQL, Docker Compose and Azure deployments with GitHub Actions.
+- [AI or Real?](https://github.com/CarlosJChileS/ai-or-real-quiz) · Multiplayer computer vision quiz with OpenCV and MediaPipe gesture controls.
+- [Clean Architecture Todo API](https://github.com/CarlosJChileS/clean-architecture-todo-api) · TypeScript REST API with interchangeable data sources.
+- [Personal portfolio](https://github.com/CarlosJChileS/carlos-chile-portfolio) · Bilingual site with live demos, team contributions and downloadable résumés.
 
 ## Engineering toolkit
 
@@ -31,3 +70,5 @@ I build web applications and REST APIs with **C#, ASP.NET Core, React and TypeSc
 - **Testing and delivery** · Playwright, pytest, NUnit, Git, Docker, GitHub Actions, Azure
 
 I’m studying Software Engineering at Universidad Laica Eloy Alfaro de Manabí (ULEAM).
+
+[Ver mi portafolio en español](https://carlos-chile-portfolio.vercel.app/?lang=es) · [Contact me](mailto:carloschilesilva@gmail.com)
