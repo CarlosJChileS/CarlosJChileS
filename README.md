@@ -1,10 +1,12 @@
-# Carlos Chile · Full-Stack Developer
+# Carlos Chile · Applied AI & Full-Stack Developer
 
-**Open to remote full-stack and backend roles** · Manta, Ecuador (UTC-5)
+**Open to remote roles in applied AI, full-stack and backend development** · Manta, Ecuador
 
 [Portfolio](https://carlos-chile-portfolio.vercel.app) · [Résumé (EN)](https://carlos-chile-portfolio.vercel.app/Carlos-Chile-en.pdf) · [CV (ES)](https://carlos-chile-portfolio.vercel.app/Carlos-Chile-es.pdf) · [LinkedIn](https://www.linkedin.com/in/carloschile/) · [Email](mailto:carloschilesilva@gmail.com)
 
-I build web applications and REST APIs with **C#, ASP.NET Core, React and TypeScript**. At ULEAM, I developed university systems with Blazor Server. For a law firm, I built a CRM that connected cases, meetings and finances.
+I build AI tools for fraud review and speech analysis. My team reached the **Viamatica HackIAthon 2026 final** with RastroSeguro. I also built a local **MCP server** for Ecuadorian data governance.
+
+I work with **Python, FastAPI, C#, ASP.NET Core, React and TypeScript**. My full-stack experience includes university systems at ULEAM and a CRM for a law firm.
 
 ## Featured projects
 
@@ -72,3 +74,4 @@ I built a local Model Context Protocol server that connects AI assistants to Ecu
 I’m studying Software Engineering at Universidad Laica Eloy Alfaro de Manabí (ULEAM).
 
 [Ver mi portafolio en español](https://carlos-chile-portfolio.vercel.app/?lang=es) · [Contact me](mailto:carloschilesilva@gmail.com)
+
