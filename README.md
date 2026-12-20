@@ -1,41 +1,24 @@
-# Carlos Chile
+# Carlos Chile · Full-Stack Developer
 
-**Software Engineering Student | Full-Stack Developer | Applied AI**
+**Open to remote full-stack and backend roles** · Manta, Ecuador (UTC-5)
 
-I build reliable web applications and practical AI solutions for real-world workflows. My current focus is enterprise software development with C#/.NET, SQL databases, REST APIs, clean architecture, automated testing and cloud delivery.
+[Portfolio](https://carlos-chile-portfolio.vercel.app) · [Résumé (EN)](https://carlos-chile-portfolio.vercel.app/Carlos-Chile-en.pdf) · [CV (ES)](https://carlos-chile-portfolio.vercel.app/Carlos-Chile-es.pdf) · [LinkedIn](https://www.linkedin.com/in/carloschile/) · [Email](mailto:carloschilesilva@gmail.com)
 
-## Core expertise
+I build REST APIs and web applications with C#, ASP.NET Core, React and TypeScript. At ULEAM I worked on university systems with Blazor Server. For a law firm, I built a CRM that brings case records, meetings and finances into one workspace.
 
-- **Backend:** C#, .NET, ASP.NET Core, Node.js, Express, Python, FastAPI, REST APIs
-- **Architecture:** Clean Architecture, N-Layer Architecture, CQRS, SOLID, separation of concerns
-- **Databases:** SQL Server, PostgreSQL, MySQL, SQLite, Entity Framework Core, Supabase
-- **Frontend:** React, Next.js, Angular, TypeScript, JavaScript, Blazor, HTML, CSS
-- **Testing and quality:** NUnit, pytest, Vitest, Playwright E2E, functional testing, integration testing, code review
-- **DevOps and cloud:** Git, GitHub, Azure DevOps, GitHub Actions, Docker, Azure, Vercel, CI/CD
-- **Applied AI:** RAG, embeddings, NLP, document intelligence, explainable scoring, computer vision and speech analysis
+## Selected work
 
-## Featured public projects
+- **[RastroSeguro](https://github.com/Marcwos/RastroSeguro_hackIAthon/commits?author=CarlosJChileS)** · Viamatica HackIAthon 2026 finalist. I implemented persistent assistant history and PDF case reports so insurance analysts could resume and share investigations.
+- **[ExposIA](https://exposia-clean.vercel.app)** · I integrated visual slide analysis and pronunciation feedback into a presentation coach. [My commits](https://github.com/DweskZ/ExposiaClean/commits?author=CarlosJChileS)
+- **[Brecha Tecnológica Ecuador](https://brechatecnologicaenelecuador.vercel.app)** · Our thesis dashboard explores access to technology using INEC and World Bank data. I adapted the trend and correlation views to work independently of API availability.
+- **[AlertaViva](https://github.com/CarlosJChileS/AlertaViva)** · I used shared location data to surface nearby aid first and added volunteer registration.
+- **[TaskMate](https://github.com/CarlosJChileS/taskmate)** · A Node.js and PostgreSQL task manager packaged with Docker Compose and deployed to Azure with GitHub Actions.
 
-- **[ExposIA](https://github.com/CarlosJChileS/exposia)** - AI presentation coach using FastAPI, React, audio analysis and Docker.
-- **[Smart Fit Pulse](https://github.com/CarlosJChileS/smart-fit-pulse)** - Explainable risk-scoring PWA with prioritized alerts and Playwright E2E tests.
-- **[AI or Real?](https://github.com/CarlosJChileS/ai-or-real-quiz)** - Real-time computer-vision quiz using Python, OpenCV and MediaPipe.
-- **[TaskMate](https://github.com/CarlosJChileS/taskmate)** - REST application with Node.js, Express, PostgreSQL, Docker Compose and Azure CI/CD.
-- **[Clean Architecture Todo API](https://github.com/CarlosJChileS/clean-architecture-todo-api)** - REST API demonstrating clean architecture and interchangeable data sources.
-- **[WatchHub](https://github.com/CarlosJChileS/watchhub-streaming)** - Streaming platform with 2FA, subscriptions, analytics, E2E testing and GitHub Actions.
+## Tools I use
 
-## Applied AI and hackathon work
+- **Backend and data** · C#, ASP.NET Core, Python, FastAPI, Node.js, SQL Server, PostgreSQL, Supabase
+- **Frontend** · React, TypeScript, Next.js, Blazor Server
+- **Testing and delivery** · Playwright, pytest, NUnit, Git, Docker, GitHub Actions, Azure
+- **Applied AI** · Speech analysis, NLP, retrieval-augmented generation and document processing
 
-- **RastroSeguro** - HackIAthon finalist project focused on explainable insurance-fraud prioritization, Machine Learning, NLP, graph analysis and human review.
-- **AI tender analysis** - Document-intelligence prototype for extracting requirements and identifying compliance gaps in bidding documents.
-
-## Professional interests
-
-Enterprise application development, .NET backend engineering, API design, application support, software quality, data-driven products, AI agents, multimodal systems and business automation.
-
-## Contact
-
-- Email: carloschilesilva@gmail.com
-- Location: Manta, Ecuador
-- Open to full-time and part-time remote opportunities.
-
-> Selected work is presented at a high level. Confidential client and institutional implementations are intentionally not published.
+Estudio Ingeniería de Software en la ULEAM y busco oportunidades remotas. [Ver proyectos y colaboraciones en español](https://carlos-chile-portfolio.vercel.app/?lang=es)
